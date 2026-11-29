@@ -1,5 +1,5 @@
 // SiNilai v0.7: SiNilai v0.6 yang dipisah menjadi sembilan fungsi, masing-masing satu tugas.
-// Prinsip: hasil tunggal lewat return, hasil banyak lewat referensi, dan tanpa variabel global.
+// Prinsip: hasil tunggal lewat return, hasil banyak lewat referensi, dan tanpa variabel global..
 #include <cctype>
 #include <iomanip>
 #include <iostream>
